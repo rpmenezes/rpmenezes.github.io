@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-23T17:32:52.913168+00:00",
+  "updated": "2026-11-30T18:33:47.761737+00:00",
   "stats": {
     "paperCount": 246,
     "hIndex": 23,
-    "citationCount": 3281,
-    "influentialCitationCount": 129
+    "citationCount": 3289,
+    "influentialCitationCount": 130
   },
   "publications": [
     {
@@ -181,7 +181,7 @@
       "venue": "People and Nature",
       "doiValue": "10.1002/pan3.70081",
       "doiUrl": "https://doi.org/10.1002/pan3.70081",
-      "citationCount": 7
+      "citationCount": 8
     },
     {
       "year": "2025",
@@ -287,7 +287,7 @@
       "venue": "Environment and Planning B: Urban Analytics and City Science",
       "doiValue": "10.1177/23998083231219294",
       "doiUrl": "https://doi.org/10.1177/23998083231219294",
-      "citationCount": 23
+      "citationCount": 25
     },
     {
       "year": "2024",
@@ -430,7 +430,7 @@
       "venue": "PLOS ONE",
       "doiValue": "10.1371/journal.pone.0260874",
       "doiUrl": "https://doi.org/10.1371/journal.pone.0260874",
-      "citationCount": 41
+      "citationCount": 42
     },
     {
       "year": "2022",

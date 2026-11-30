@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T17:33:18.904425+00:00",
+  "updated": "2026-11-30T18:34:15.941931+00:00",
   "collaborators": [
     {
       "authorId": "2110648641",
@@ -1728,6 +1728,40 @@
       ]
     },
     {
+      "authorId": "3015736",
+      "name": "Giuseppe Mangioni",
+      "collaborationCount": 5,
+      "firstCollabYear": 2009,
+      "lastCollabYear": 2014,
+      "sharedPapers": [
+        {
+          "paperId": "51274b4cdc51ed9dc557634a50e4aae77e70d0ef",
+          "title": "Social system as complex networks",
+          "year": 2014
+        },
+        {
+          "paperId": "98479d423079290d0df65f5f04fb2c9198a7351a",
+          "title": "FINAL PROGRAM BOOK OF ABSTRACTS",
+          "year": 2014
+        },
+        {
+          "paperId": "a43b9134ba5d4517bdb2222f2492943a162cbf87",
+          "title": "Social system as complex networks",
+          "year": 2014
+        },
+        {
+          "paperId": "d39e466b764e4b3f6b0832affb1c7587d8415dff",
+          "title": "Book announcements [Bookshelf]",
+          "year": 2010
+        },
+        {
+          "paperId": "69f289c86285957103e9c9a1187a0db77ef7d6b2",
+          "title": "Complex Networks: Results of the 1st International Workshop on Complex Networks - CompleNet 2009",
+          "year": 2009
+        }
+      ]
+    },
+    {
       "authorId": "38733838",
       "name": "Evan Stoner",
       "collaborationCount": 5,
@@ -2039,35 +2073,6 @@
           "paperId": "775f3380f354fc206b1b31b000297fac14a2bdef",
           "title": "Editorial",
           "year": 2016
-        }
-      ]
-    },
-    {
-      "authorId": "3015736",
-      "name": "Giuseppe Mangioni",
-      "collaborationCount": 4,
-      "firstCollabYear": 2009,
-      "lastCollabYear": 2014,
-      "sharedPapers": [
-        {
-          "paperId": "51274b4cdc51ed9dc557634a50e4aae77e70d0ef",
-          "title": "Social system as complex networks",
-          "year": 2014
-        },
-        {
-          "paperId": "98479d423079290d0df65f5f04fb2c9198a7351a",
-          "title": "FINAL PROGRAM BOOK OF ABSTRACTS",
-          "year": 2014
-        },
-        {
-          "paperId": "a43b9134ba5d4517bdb2222f2492943a162cbf87",
-          "title": "Social system as complex networks",
-          "year": 2014
-        },
-        {
-          "paperId": "69f289c86285957103e9c9a1187a0db77ef7d6b2",
-          "title": "Complex Networks: Results of the 1st International Workshop on Complex Networks - CompleNet 2009",
-          "year": 2009
         }
       ]
     },
@@ -3582,6 +3587,25 @@
           "paperId": "3f4f30a123825ac8ddcf65c2ebf720bf18e2ff7b",
           "title": "Using Network Science to Understand the Structure of Brazilian Popular Music",
           "year": 2011
+        }
+      ]
+    },
+    {
+      "authorId": "3334430",
+      "name": "Santo Fortunato",
+      "collaborationCount": 2,
+      "firstCollabYear": 2009,
+      "lastCollabYear": 2010,
+      "sharedPapers": [
+        {
+          "paperId": "d39e466b764e4b3f6b0832affb1c7587d8415dff",
+          "title": "Book announcements [Bookshelf]",
+          "year": 2010
+        },
+        {
+          "paperId": "69f289c86285957103e9c9a1187a0db77ef7d6b2",
+          "title": "Complex Networks: Results of the 1st International Workshop on Complex Networks - CompleNet 2009",
+          "year": 2009
         }
       ]
     },
@@ -6256,6 +6280,20 @@
       ]
     },
     {
+      "authorId": "2110585352",
+      "name": "Tong Lee",
+      "collaborationCount": 1,
+      "firstCollabYear": 2010,
+      "lastCollabYear": 2010,
+      "sharedPapers": [
+        {
+          "paperId": "d39e466b764e4b3f6b0832affb1c7587d8415dff",
+          "title": "Book announcements [Bookshelf]",
+          "year": 2010
+        }
+      ]
+    },
+    {
       "authorId": "144813437",
       "name": "R. Perrone",
       "collaborationCount": 1,
@@ -6279,20 +6317,6 @@
         {
           "paperId": "4cdbaa82c5f21c6b46444e4f5169ba25c9c52727",
           "title": "Evaluating failure in terrain coverage by autonomous agents",
-          "year": 2009
-        }
-      ]
-    },
-    {
-      "authorId": "3334430",
-      "name": "Santo Fortunato",
-      "collaborationCount": 1,
-      "firstCollabYear": 2009,
-      "lastCollabYear": 2009,
-      "sharedPapers": [
-        {
-          "paperId": "69f289c86285957103e9c9a1187a0db77ef7d6b2",
-          "title": "Complex Networks: Results of the 1st International Workshop on Complex Networks - CompleNet 2009",
           "year": 2009
         }
       ]
@@ -7069,7 +7093,7 @@
     },
     {
       "authorId": "2522675313",
-      "name": "P. Tan",
+      "name": "Pang-Ning Tan",
       "collaborationCount": 1,
       "firstCollabYear": 2006,
       "lastCollabYear": 2006,
