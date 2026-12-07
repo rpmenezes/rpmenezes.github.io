@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30T18:33:47.761737+00:00",
+  "updated": "2026-12-07T18:39:19.297486+00:00",
   "stats": {
-    "paperCount": 246,
+    "paperCount": 247,
     "hIndex": 23,
-    "citationCount": 3289,
+    "citationCount": 3304,
     "influentialCitationCount": 130
   },
   "publications": [
@@ -65,7 +65,7 @@
       "venue": "Computers in Biology and Medicine",
       "doiValue": "10.1016/j.compbiomed.2026.111599",
       "doiUrl": "https://doi.org/10.1016/j.compbiomed.2026.111599",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "year": "2026",
@@ -287,7 +287,7 @@
       "venue": "Environment and Planning B: Urban Analytics and City Science",
       "doiValue": "10.1177/23998083231219294",
       "doiUrl": "https://doi.org/10.1177/23998083231219294",
-      "citationCount": 25
+      "citationCount": 26
     },
     {
       "year": "2024",
@@ -345,7 +345,7 @@
       "venue": "Nature Human Behaviour",
       "doiValue": "10.1038/s41562-023-01660-3",
       "doiUrl": "https://doi.org/10.1038/s41562-023-01660-3",
-      "citationCount": 72
+      "citationCount": 75
     },
     {
       "year": "2023",
@@ -430,7 +430,7 @@
       "venue": "PLOS ONE",
       "doiValue": "10.1371/journal.pone.0260874",
       "doiUrl": "https://doi.org/10.1371/journal.pone.0260874",
-      "citationCount": 42
+      "citationCount": 43
     },
     {
       "year": "2022",
