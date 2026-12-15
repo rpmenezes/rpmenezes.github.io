@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07T18:39:19.297486+00:00",
+  "updated": "2026-12-15T00:48:04.574635+00:00",
   "stats": {
     "paperCount": 247,
     "hIndex": 23,
-    "citationCount": 3304,
+    "citationCount": 3321,
     "influentialCitationCount": 130
   },
   "publications": [
@@ -154,7 +154,7 @@
       "venue": "The Journal of Precision Medicine: Health and Disease",
       "doiValue": "10.1016/j.premed.2025.100015",
       "doiUrl": "https://doi.org/10.1016/j.premed.2025.100015",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "year": "2025",
@@ -415,7 +415,7 @@
       "venue": "Nature Communications",
       "doiValue": "10.1038/s41467-022-29592-y",
       "doiUrl": "https://doi.org/10.1038/s41467-022-29592-y",
-      "citationCount": 28
+      "citationCount": 29
     },
     {
       "year": "2022",
