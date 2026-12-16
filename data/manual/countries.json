@@ -66,5 +66,7 @@
   { "id": 504, "name": "Morocco",              "category": "want" },
   { "id": 710, "name": "South Africa",         "category": "want" },
   { "id": 364, "name": "Iran",                 "category": "want" },
-  { "id": 258, "name": "French Polynesia",     "category": "want" }
+  { "id": 258, "name": "French Polynesia",     "category": "want" },
+  { "id": 608, "name": "Philippines",          "category": "want" },
+  { "id": 360, "name": "Indonesia",            "category": "want" }
 ]

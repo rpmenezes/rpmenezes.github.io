@@ -455,9 +455,10 @@
                 const monthIndex = { january:0, february:1, march:2, april:3, may:4, june:5,
                                      july:6, august:7, september:8, october:9, november:10, december:11 };
                 container.innerHTML = events.map(e => {
-                    // Parse "Month YYYY" manually — new Date() is unreliable on mobile browsers
+                    // Parse "Month YYYY" or a range "Month–Month YYYY" manually (new Date() is
+                    // unreliable on mobile browsers); a range counts as past once its last month ends
                     const parts = e.date.trim().split(/\s+/);
-                    const evtMonth = monthIndex[(parts[0] || '').toLowerCase()];
+                    const evtMonth = monthIndex[(parts[0] || '').split(/[–—\-\/]/).pop().toLowerCase()];
                     const evtYear  = parseInt(parts[1], 10);
                     const isPast = !isNaN(evtYear) && evtMonth !== undefined &&
                         (evtYear < currentYear || (evtYear === currentYear && evtMonth < currentMonth));
