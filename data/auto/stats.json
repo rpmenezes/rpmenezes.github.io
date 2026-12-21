@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T00:48:04.574635+00:00",
+  "updated": "2026-12-21T14:27:10.444632+00:00",
   "stats": {
     "paperCount": 247,
     "hIndex": 23,
-    "citationCount": 3321,
-    "influentialCitationCount": 130
+    "citationCount": 3336,
+    "influentialCitationCount": 131
   },
   "publications": [
     {
@@ -65,7 +65,7 @@
       "venue": "Computers in Biology and Medicine",
       "doiValue": "10.1016/j.compbiomed.2026.111599",
       "doiUrl": "https://doi.org/10.1016/j.compbiomed.2026.111599",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "year": "2026",
@@ -181,7 +181,7 @@
       "venue": "People and Nature",
       "doiValue": "10.1002/pan3.70081",
       "doiUrl": "https://doi.org/10.1002/pan3.70081",
-      "citationCount": 8
+      "citationCount": 10
     },
     {
       "year": "2025",
@@ -329,7 +329,7 @@
       "venue": "EPJ Data Science",
       "doiValue": "10.1140/epjds/s13688-023-00411-8",
       "doiUrl": "https://doi.org/10.1140/epjds/s13688-023-00411-8",
-      "citationCount": 7
+      "citationCount": 8
     },
     {
       "year": "2023",
@@ -345,7 +345,7 @@
       "venue": "Nature Human Behaviour",
       "doiValue": "10.1038/s41562-023-01660-3",
       "doiUrl": "https://doi.org/10.1038/s41562-023-01660-3",
-      "citationCount": 75
+      "citationCount": 76
     },
     {
       "year": "2023",
@@ -415,7 +415,7 @@
       "venue": "Nature Communications",
       "doiValue": "10.1038/s41467-022-29592-y",
       "doiUrl": "https://doi.org/10.1038/s41467-022-29592-y",
-      "citationCount": 29
+      "citationCount": 30
     },
     {
       "year": "2022",
