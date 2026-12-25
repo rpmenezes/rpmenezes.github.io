@@ -230,7 +230,11 @@
 
             const been     = new Set();
             const wantToGo = new Set();
+            const lastVisit = new Map();   // "2026-12" → "Dec-26"
+            const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
             userCountries.forEach(c => {
+                const m = /^(\d{4})-(\d{2})$/.exec(c.lastVisit || '');
+                if (m) lastVisit.set(c.id, MONTHS[+m[2] - 1] + '-' + m[1].slice(2));
                 if (c.category === 'been') been.add(c.id);
                 if (c.category === 'want') wantToGo.add(c.id);
             });
@@ -265,7 +269,7 @@
                     // Country names ship with the world-atlas map data itself
                     const name = (d.properties && d.properties.name) || '';
                     if (!name) return;
-                    const cat = been.has(id) ? ' <span class="map-tag">· Been</span>'
+                    const cat = been.has(id) ? ' <span class="map-tag">· Been' + (lastVisit.has(id) ? ' · ' + lastVisit.get(id) : '') + '</span>'
                               : wantToGo.has(id) ? ' <span class="map-tag">· Want to Go</span>' : '';
                     tip.innerHTML = name + cat;
                     tip.style.opacity = 1;
