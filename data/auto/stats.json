@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T14:27:10.444632+00:00",
+  "updated": "2026-12-28T15:44:39.173016+00:00",
   "stats": {
     "paperCount": 247,
     "hIndex": 23,
     "citationCount": 3336,
-    "influentialCitationCount": 131
+    "influentialCitationCount": 130
   },
   "publications": [
     {
@@ -107,7 +107,7 @@
       "venue": "Applied Network Science",
       "doiValue": "10.1007/s41109-026-00777-4",
       "doiUrl": "https://doi.org/10.1007/s41109-026-00777-4",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "year": "2025",
@@ -345,7 +345,7 @@
       "venue": "Nature Human Behaviour",
       "doiValue": "10.1038/s41562-023-01660-3",
       "doiUrl": "https://doi.org/10.1038/s41562-023-01660-3",
-      "citationCount": 76
+      "citationCount": 77
     },
     {
       "year": "2023",
